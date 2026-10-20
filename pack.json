@@ -1,0 +1,26 @@
+{
+  "id": "ghast-kephri",
+  "name": "Ghast Kephri",
+  "author": "AJD",
+  "description": "Kephri becomes the ghast from Minecraft",
+  "version": "1.0",
+  "license": "BSD-2-Clause for the build scripts and geometry; the ghast design is Mojang's and Jagex assets are excluded (see LICENSE)",
+  "tags": [
+    "toa",
+    "boss",
+    "minecraft",
+    "fun"
+  ],
+  "models": [
+    {
+      "key": 1011719,
+      "name": "Kephri (ghast)",
+      "npcIds": [
+        11719,
+        11720,
+        11721,
+        11722
+      ]
+    }
+  ]
+}

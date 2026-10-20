@@ -1,0 +1,49 @@
+{
+  "pack": {
+    "id": "ghast-kephri",
+    "name": "Ghast Kephri",
+    "author": "AJD",
+    "version": "1.0",
+    "description": "Kephri becomes the ghast from Minecraft",
+    "license": "BSD-2-Clause for the build scripts and geometry; the ghast design is Mojang's and Jagex assets are excluded (see LICENSE)",
+    "tags": [
+      "toa",
+      "boss",
+      "minecraft",
+      "fun"
+    ]
+  },
+  "models": [
+    {
+      "name": "Kephri (ghast)",
+      "glb": "ghast-kephri.glb",
+      "meshId": 1011719,
+      "rigId": 1011719,
+      "npcIds": [
+        11719,
+        11720,
+        11721,
+        11722
+      ],
+      "scaleXZ": 175,
+      "scaleY": 175,
+      "ambient": 0,
+      "contrast": 0,
+      "animations": {
+        "9419": 9419,
+        "9572": 9572,
+        "9573": 9573,
+        "9574": 9574,
+        "9575": 9575,
+        "9576": 9576,
+        "9577": 9577,
+        "9578": 9578,
+        "9579": 9579,
+        "9580": 9580,
+        "9581": 9581,
+        "9582": 9582,
+        "9583": 9583
+      }
+    }
+  ]
+}
