@@ -1,0 +1,59 @@
+BSD 2-Clause License (build scripts and geometry only)
+
+Copyright (c) 2026, AJD
+All rights reserved.
+
+This license covers the scripts in notes/ (build_akkha.py, render_akkha.py,
+probe_akkha.py and tools/.../DumpAlpha.java), the manifest
+(source/models.json), and the way the skeleton's, sword's and shield's boxes
+are laid out and keyed on Akkha's skeleton in source/skeleton-akkha.glb,
+source/skeleton-akkha-shadow.glb and bundle.dat. It does not cover the
+Minecraft designs or textures, which are Mojang's (see "Minecraft" below), or
+any Jagex asset (see "Jagex assets" below).
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Minecraft
+
+The skeleton, the wither skeleton, the diamond sword and the shield, and the
+purple of the enchantment glint - their shapes and sizes and their textures, whose texel
+colors color every face - are from Minecraft, by Mojang Studios
+(https://minecraft.wiki/w/Skeleton, https://minecraft.wiki/w/Wither_Skeleton,
+https://minecraft.wiki/w/Diamond_Sword, https://minecraft.wiki/w/Shield). The
+reference files in notes/mojang/ (skeleton.geo.json, wither_skeleton.geo.json,
+shield.geo.json, skeleton.png, wither_skeleton.png, diamond_sword.png and
+shield.png) are from Mojang's bedrock-samples
+repository (https://github.com/Mojang/bedrock-samples) and remain Mojang's,
+under that repository's terms. They are excluded from the license above. This
+pack is not affiliated with, authorized, maintained, or endorsed by Mojang
+Studios or Microsoft. Minecraft is a trademark of Mojang Studios.
+
+Jagex assets
+
+Akkha's and his shadows' skeleton, animations and face alpha curves (in
+notes/alpha.json), the floor effects of his magic specials - in export/,
+source/*.glb and bundle.dat - and his own models in export/ are taken from the
+Old School RuneScape game cache and are excluded from the license above.
+
+This is not affiliated with, authorized, maintained, or endorsed by Jagex. Old
+School RuneScape and all associated visual assets, trademarks, and copyrights
+are the sole property of Jagex.
