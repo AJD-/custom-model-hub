@@ -128,6 +128,38 @@
     ]
   },
   {
+    "id": "ghast-kephri",
+    "name": "Ghast Kephri",
+    "author": "AJD",
+    "description": "Kephri becomes the ghast from Minecraft",
+    "version": "1.0",
+    "license": "BSD-2-Clause for the build scripts and geometry; the ghast design is Mojang's and Jagex assets are excluded (see LICENSE)",
+    "tags": [
+      "toa",
+      "boss",
+      "minecraft",
+      "fun"
+    ],
+    "formatVersion": 3,
+    "commit": "50352d49aca30161b5f915a26e0af87e10a698e3",
+    "size": 149175,
+    "sha256": "499466c03136662fc982ac4655374fcb218ded3b34f5bfd1cadd3fda76fd691a",
+    "hasIcon": true,
+    "repo": "https://github.com/AJD-/custom-model-hub/blob/pack-ghast-kephri/ABOUT.md",
+    "models": [
+      {
+        "key": 1011719,
+        "name": "Kephri (ghast)",
+        "npcIds": [
+          11719,
+          11720,
+          11721,
+          11722
+        ]
+      }
+    ]
+  },
+  {
     "id": "ham-members",
     "name": "H.A.M. Hams",
     "author": "AJD",
