@@ -234,6 +234,51 @@
     ]
   },
   {
+    "id": "skeleton-akkha",
+    "name": "Skeleton Akkha",
+    "author": "AJD",
+    "description": "Akkha becomes a Minecraft skeleton",
+    "version": "1.0",
+    "license": "BSD-2-Clause for the build scripts and geometry; the Minecraft designs are Mojang's and Jagex assets are excluded (see LICENSE)",
+    "tags": [
+      "toa",
+      "boss",
+      "minecraft",
+      "fun"
+    ],
+    "formatVersion": 3,
+    "commit": "d2d0a5cdf80da9b143b6e9ae6a893a88cfa7c0ff",
+    "size": 1926773,
+    "sha256": "40224a0423df8d24c3547a2e6ad80c7d6bf013373a5a7d8e33ff3e8294966e70",
+    "hasIcon": true,
+    "repo": "https://github.com/AJD-/custom-model-hub/blob/pack-skeleton-akkha/ABOUT.md",
+    "models": [
+      {
+        "key": 1011789,
+        "name": "Akkha (skeleton)",
+        "npcIds": [
+          11789,
+          11790,
+          11791,
+          11792,
+          11793,
+          11794,
+          11795,
+          11796
+        ]
+      },
+      {
+        "key": 1011797,
+        "name": "Akkha's Shadow (wither skeleton)",
+        "npcIds": [
+          11797,
+          11798,
+          11799
+        ]
+      }
+    ]
+  },
+  {
     "id": "vacuum-mole",
     "name": "Vacuum Mole",
     "author": "AJD",
