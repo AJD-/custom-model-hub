@@ -392,6 +392,50 @@
     ]
   },
   {
+    "id": "zalcano-maid",
+    "name": "Maid Zalcano",
+    "author": "AJD",
+    "description": "Zalcano in a maid's dress.",
+    "version": "1.0",
+    "license": "BSD-2-Clause for custom assets; Jagex assets excluded (see LICENSE)",
+    "tags": [
+      "prifddinas",
+      "boss",
+      "maid",
+      "fun"
+    ],
+    "formatVersion": 3,
+    "commit": "d407214e5594ae39c1a227083fca01ce81a87f18",
+    "size": 2373335,
+    "sha256": "4b24b55c38cebaea4a316541bfad6bf80463015813d358a414921ead6b12915e",
+    "hasIcon": true,
+    "repo": "https://github.com/AJD-/custom-model-hub/blob/pack-zalcano-maid/ABOUT.md",
+    "models": [
+      {
+        "key": 1009049,
+        "name": "Zalcano (maid)",
+        "npcIds": [
+          9049
+        ]
+      },
+      {
+        "key": 1009050,
+        "name": "Zalcano, cooled (maid)",
+        "npcIds": [
+          9050
+        ]
+      },
+      {
+        "key": 1008731,
+        "name": "Smolcano (maid)",
+        "npcIds": [
+          8731,
+          8739
+        ]
+      }
+    ]
+  },
+  {
     "id": "zanik-thralls",
     "name": "Zanik Thralls",
     "author": "AJD",
