@@ -1,0 +1,57 @@
+{
+  "pack": {
+    "id": "zalcano-maid",
+    "name": "Maid Zalcano",
+    "author": "AJD",
+    "version": "1.0",
+    "description": "Zalcano in a maid's dress.",
+    "license": "BSD-2-Clause for custom assets; Jagex assets excluded (see LICENSE)",
+    "tags": ["prifddinas", "boss", "maid", "fun"]
+  },
+  "models": [
+    {
+      "name": "Zalcano (maid)",
+      "glb": "zalcano-maid-9049.glb",
+      "meshId": 1009049,
+      "rigId": 1009049,
+      "npcIds": [9049],
+      "scaleXZ": 152,
+      "scaleY": 152,
+      "ambient": 30,
+      "contrast": 44,
+      "animations": {
+        "8429": 8429, "8430": 8430, "8431": 8431, "8432": 8432, "8433": 8433, "8434": 8434,
+        "8435": 8435, "8436": 8436, "8437": 8437, "8438": 8438, "8439": 8439, "8440": 8440,
+        "8442": 8442, "8445": 8445, "8446": 8446, "8447": 8447, "8766": 8766
+      }
+    },
+    {
+      "name": "Zalcano, cooled (maid)",
+      "glb": "zalcano-maid-9050.glb",
+      "meshId": 1009050,
+      "rigId": 1009050,
+      "npcIds": [9050],
+      "scaleXZ": 152,
+      "scaleY": 152,
+      "ambient": 30,
+      "contrast": 44,
+      "animations": {
+        "8429": 8429, "8430": 8430, "8431": 8431, "8432": 8432, "8433": 8433, "8434": 8434,
+        "8435": 8435, "8436": 8436, "8437": 8437, "8438": 8438, "8439": 8439, "8440": 8440,
+        "8442": 8442, "8445": 8445, "8446": 8446, "8447": 8447, "8766": 8766
+      }
+    },
+    {
+      "name": "Smolcano (maid)",
+      "glb": "zalcano-maid-9049.glb",
+      "meshId": 1008731,
+      "rigId": 1008731,
+      "npcIds": [8731, 8739],
+      "scaleXZ": 30,
+      "scaleY": 30,
+      "ambient": 0,
+      "contrast": 0,
+      "animations": { "8429": 8429, "8447": 8447 }
+    }
+  ]
+}

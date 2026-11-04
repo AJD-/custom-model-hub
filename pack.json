@@ -1,0 +1,38 @@
+{
+  "id": "zalcano-maid",
+  "name": "Maid Zalcano",
+  "author": "AJD",
+  "description": "Zalcano in a maid's dress.",
+  "version": "1.0",
+  "license": "BSD-2-Clause for custom assets; Jagex assets excluded (see LICENSE)",
+  "tags": [
+    "prifddinas",
+    "boss",
+    "maid",
+    "fun"
+  ],
+  "models": [
+    {
+      "key": 1009049,
+      "name": "Zalcano (maid)",
+      "npcIds": [
+        9049
+      ]
+    },
+    {
+      "key": 1009050,
+      "name": "Zalcano, cooled (maid)",
+      "npcIds": [
+        9050
+      ]
+    },
+    {
+      "key": 1008731,
+      "name": "Smolcano (maid)",
+      "npcIds": [
+        8731,
+        8739
+      ]
+    }
+  ]
+}
