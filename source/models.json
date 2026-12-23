@@ -1,0 +1,70 @@
+{
+  "pack": {
+    "id": "bee-duke",
+    "name": "Bee Duke Sucellus",
+    "author": "AJD",
+    "version": "1.0",
+    "description": "Duke Sucellus becomes the bee from Minecraft. The bee's design and textures are Mojang's (Minecraft); the Duke keeps his own animations and his ice alcove.",
+    "license": "BSD-2-Clause for the build scripts and geometry; the bee design is Mojang's and Jagex assets are excluded (see LICENSE)",
+    "tags": [
+      "dt2",
+      "boss",
+      "minecraft",
+      "fun"
+    ]
+  },
+  "models": [
+    {
+      "name": "Duke Sucellus (calm bee)",
+      "glb": "bee-duke-calm.glb",
+      "meshId": 1012166,
+      "rigId": 1012166,
+      "npcIds": [
+        12166,
+        12167
+      ],
+      "scaleXZ": 128,
+      "scaleY": 128,
+      "ambient": 0,
+      "contrast": 35,
+      "animations": {
+        "10174": 10174,
+        "10175": 10175,
+        "10176": 10176,
+        "10177": 10177,
+        "10178": 10178,
+        "10179": 10179,
+        "10180": 10180,
+        "10181": 10181,
+        "10182": 10182,
+        "10183": 10183
+      }
+    },
+    {
+      "name": "Duke Sucellus (angry bee)",
+      "glb": "bee-duke-angry.glb",
+      "meshId": 1012191,
+      "rigId": 1012191,
+      "npcIds": [
+        12191,
+        12192
+      ],
+      "scaleXZ": 128,
+      "scaleY": 128,
+      "ambient": 0,
+      "contrast": 35,
+      "animations": {
+        "10174": 10174,
+        "10175": 10175,
+        "10176": 10176,
+        "10177": 10177,
+        "10178": 10178,
+        "10179": 10179,
+        "10180": 10180,
+        "10181": 10181,
+        "10182": 10182,
+        "10183": 10183
+      }
+    }
+  ]
+}
